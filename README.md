@@ -7,6 +7,9 @@ A pathfinding visualizer built with Python and Pygame. Create obstacles on a gri
 - Right-click or drag to remove walls
 - Spacebar to run algorithm
 
+## images
+![preview of game](/images/image.png)
+
 ## algorithms to add
 [x] BFS <br>
 [x] DFS <br>
