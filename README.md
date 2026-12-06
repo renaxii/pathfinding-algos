@@ -23,3 +23,5 @@ A pathfinding visualizer built with Python and Pygame. Create obstacles on a gri
 11/27 - Added DFS, Dijkstra's algorithm, and A*; algorithm selection
 <br>
 11/29 - Used [default.tmpl template](https://raw.githubusercontent.com/pygame-web/pygbag/main/static/default.tmpl?utm_source=chatgpt.com) for pathfinding.tmpl to customize display
+<br>
+12/06 - Successfully deployed on Github pages
